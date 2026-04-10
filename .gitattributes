@@ -1,0 +1,11 @@
+
+*.db linguist-vendored=true
+*.sqlite linguist-vendored=true
+data/* linguist-vendored=true
+
+*.json linguist-detectable=false
+*.md linguist-detectable=false
+*.mjs linguist-detectable=false
+*.js linguist-detectable=false
+
+*.ts linguist-detectable=true
