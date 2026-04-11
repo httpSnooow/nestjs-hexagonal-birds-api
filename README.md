@@ -20,10 +20,10 @@ O coração arquitetural aqui desfruta do isolamento do "Core" em relação ao m
 
 ## 👥 Membros da Dupla e Tarefas
 
-| Integrante |
-| :--- | 
-| **Guilherme Eduardo de Deus Oliveira** | 
-| **Johnathan Ramos** | 
+| Integrante | Tarefas | 
+| :--- | :--- | 
+| **Guilherme Eduardo de Deus Oliveira** | Implementação da Arquitetura, Exception handler e Validações de negócio | 
+| **Johnathan Ramos** | Implementação das Entidades, TypeORM e Revisões de Endpoint | 
 
 
 ---
