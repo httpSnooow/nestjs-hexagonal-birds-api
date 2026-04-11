@@ -23,7 +23,7 @@ O coração arquitetural aqui desfruta do isolamento do "Core" em relação ao m
 | Integrante |
 | :--- | 
 | **Guilherme Eduardo de Deus Oliveira** | 
-| **[Nome Dupla]** | 
+| **Johnathan Ramos** | 
 
 
 ---
